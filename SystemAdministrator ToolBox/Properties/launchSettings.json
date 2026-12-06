@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SystemAdministrator ToolBox (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SystemAdministrator ToolBox (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

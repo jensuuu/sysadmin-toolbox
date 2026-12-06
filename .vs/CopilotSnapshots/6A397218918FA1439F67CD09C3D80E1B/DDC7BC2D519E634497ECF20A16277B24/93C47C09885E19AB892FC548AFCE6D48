@@ -1,0 +1,137 @@
+﻿using Microsoft.UI.Xaml;
+using Microsoft.UI.Xaml.Controls;
+using System.Diagnostics;
+using System.Net;
+using System.Net.NetworkInformation;
+using System.Net.Sockets;
+using System.Text;
+using Windows.ApplicationModel.DataTransfer;
+
+namespace SystemAdministrator_ToolBox;
+
+public sealed partial class MainPage : Page
+{
+    private readonly Dictionary<string, UIElement> _panels;
+    private string _snapshot = string.Empty;
+
+    public MainPage()
+    {
+        _panels = new()
+        {
+            ["Dashboard"] = DashboardPanel,
+            ["Network"] = NetworkPanel,
+            ["Identity"] = IdentityPanel,
+            ["Windows"] = WindowsPanel,
+            ["Services"] = ServicesPanel,
+            ["Storage"] = StoragePanel,
+            ["Security"] = SecurityPanel
+        };
+        InitializeComponent();
+        Loaded += (_, _) => RefreshSystemFacts();
+    }
+
+    private void NavigationList_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (NavigationList.SelectedItem is not ListViewItem item || item.Tag is not string key) return;
+        foreach (var panel in _panels.Values) panel.Visibility = Visibility.Collapsed;
+        _panels[key].Visibility = Visibility.Visible;
+        var titles = new Dictionary<string, (string eyebrow, string title, string description)>
+        {
+            ["Dashboard"] = ("OVERVIEW", "Administrator dashboard", "A fast, safe starting point for diagnosing and maintaining this Windows machine."),
+            ["Network"] = ("DIAGNOSTICS", "Network & DNS", "Test reachability, name resolution, and TCP connectivity from this machine."),
+            ["Identity"] = ("IDENTITY", "Identity & domain", "Review computer membership and open supported Windows management surfaces."),
+            ["Windows"] = ("PLATFORM", "Windows health", "Activation, servicing, updates, repair, and recovery entry points."),
+            ["Services"] = ("OPERATIONS", "Services & events", "Control services and inspect logs, tasks, shares, and performance."),
+            ["Storage"] = ("PERFORMANCE", "Storage & performance", "Inspect drives and launch built-in tools for resource pressure and cleanup."),
+            ["Security"] = ("SECURITY", "Security center", "Review firewall, Defender, policy, certificates, and BitLocker surfaces.")
+        };
+        var value = titles[key];
+        PageEyebrow.Text = value.eyebrow;
+        PageTitle.Text = value.title;
+        PageDescription.Text = value.description;
+    }
+
+    private void Refresh_Click(object sender, RoutedEventArgs e) => RefreshSystemFacts();
+
+    private void RefreshSystemFacts()
+    {
+        var os = Environment.OSVersion.Version;
+        var user = Environment.UserName;
+        var domain = Environment.UserDomainName;
+        ComputerNameText.Text = Environment.MachineName;
+        ComputerDetailText.Text = $"{Environment.ProcessorCount} logical processors";
+        UserNameText.Text = user;
+        UserDetailText.Text = $"Context: {domain}";
+        OsText.Text = "Windows";
+        OsDetailText.Text = $"Version {os.Major}.{os.Minor} · {Environment.Is64BitOperatingSystem switch { true => "64-bit", _ => "32-bit" }}";
+
+        var drives = DriveInfo.GetDrives().Where(d => d.IsReady).Select(d => $"{d.Name.TrimEnd('\\')}  {d.TotalFreeSpace / 1024d / 1024 / 1024:0.0} GB free / {d.TotalSize / 1024d / 1024 / 1024:0.0} GB");
+        var driveSummary = string.Join(Environment.NewLine, drives);
+        DriveOutput.Text = string.IsNullOrWhiteSpace(driveSummary) ? "No ready drives reported." : driveSummary;
+        _snapshot = $"Computer: {Environment.MachineName}\nUser: {domain}\\{user}\nOS: Windows {os}\nArchitecture: {(Environment.Is64BitOperatingSystem ? "64-bit" : "32-bit")}\nDrives:\n{driveSummary}";
+        SnapshotText.Text = _snapshot;
+        IdentityOutput.Text = $"Computer: {Environment.MachineName}\nMembership context: {domain}\nUser: {domain}\\{user}";
+        HealthBadge.Text = "Ready · facts refreshed";
+    }
+
+    private void PowerShell_Click(object sender, RoutedEventArgs e) => Launch("powershell.exe");
+
+    private async void NetworkCheck_Click(object sender, RoutedEventArgs e)
+    {
+        var host = HostInput.Text.Trim();
+        if (string.IsNullOrWhiteSpace(host)) { NetworkOutput.Text = "Enter a hostname or IP address first."; return; }
+        var portText = PortInput.Text.Trim();
+        var port = int.TryParse(portText, out var parsedPort) ? parsedPort : 443;
+        if (port is < 1 or > 65535) { NetworkOutput.Text = "Port must be between 1 and 65535."; return; }
+        NetworkOutput.Text = $"Checking {host}…";
+        var lines = new List<string> { $"Target: {host}:{port}" };
+        try
+        {
+            var addresses = await Dns.GetHostAddressesAsync(host);
+            lines.Add($"DNS: OK ({string.Join(", ", addresses.Take(3).Select(a => a.ToString()))})");
+            using var ping = new Ping();
+            var reply = await ping.SendPingAsync(host, 2000);
+            lines.Add(reply.Status == IPStatus.Success ? $"Ping: OK ({reply.RoundtripTime} ms)" : $"Ping: {reply.Status}");
+        }
+        catch (Exception ex) { lines.Add($"DNS/Ping: FAILED ({ex.Message})"); }
+        try
+        {
+            using var client = new TcpClient();
+            await client.ConnectAsync(host, port).WaitAsync(TimeSpan.FromSeconds(3));
+            lines.Add("TCP: OPEN");
+        }
+        catch { lines.Add("TCP: CLOSED or unreachable"); }
+        NetworkOutput.Text = string.Join(Environment.NewLine, lines);
+    }
+
+    private void Utility_Click(object sender, RoutedEventArgs e)
+    {
+        if (sender is Button button && button.Tag is string command) LaunchTool(command);
+    }
+
+    private void LaunchTool(string command)
+    {
+        var map = new Dictionary<string, (string file, string args)>
+        {
+            ["activation"] = ("ms-settings:activation", ""), ["domain"] = ("sysdm.cpl", ""), ["users"] = ("lusrmgr.msc", ""),
+            ["devices"] = ("devmgmt.msc", ""), ["updates"] = ("ms-settings:windowsupdate", ""), ["events"] = ("eventvwr.msc", ""),
+            ["adusers"] = ("dsa.msc", ""), ["credentials"] = ("rundll32.exe", "keymgr.dll,KRShowKeyMgr"), ["slmgr"] = ("cscript.exe", "//NoLogo %windir%\\system32\\slmgr.vbs /dlv"),
+            ["sfc"] = ("powershell.exe", "-NoProfile -Command Start-Process cmd.exe -Verb RunAs -ArgumentList '/c sfc /scannow'"), ["dism"] = ("powershell.exe", "-NoProfile -Command Start-Process cmd.exe -Verb RunAs -ArgumentList '/c DISM /Online /Cleanup-Image /RestoreHealth'"),
+            ["recovery"] = ("ms-settings:recovery", ""), ["services"] = ("services.msc", ""), ["tasks"] = ("taskschd.msc", ""), ["computer"] = ("compmgmt.msc", ""), ["shares"] = ("fsmgmt.msc", ""), ["perfmon"] = ("perfmon.msc", ""),
+            ["disk"] = ("diskmgmt.msc", ""), ["resmon"] = ("resmon.exe", ""), ["cleanmgr"] = ("cleanmgr.exe", ""), ["msinfo"] = ("msinfo32.exe", ""),
+            ["security"] = ("windowsdefender:", ""), ["firewall"] = ("wf.msc", ""), ["secpol"] = ("secpol.msc", ""), ["certmgr"] = ("certmgr.msc", ""), ["gpedit"] = ("gpedit.msc", ""), ["bitlocker"] = ("control.exe", "/name Microsoft.BitLockerDriveEncryption")
+        };
+        if (map.TryGetValue(command, out var target)) Launch(target.file, target.args);
+    }
+
+    private void Launch(string file, string args = "")
+    {
+        try { Process.Start(new ProcessStartInfo(file, args) { UseShellExecute = true }); }
+        catch (Exception ex) { NetworkOutput.Text = $"Could not open {file}: {ex.Message}"; }
+    }
+
+    private void CopySnapshot_Click(object sender, RoutedEventArgs e)
+    {
+        var package = new DataPackage(); package.SetText(_snapshot); Clipboard.SetContent(package); HealthBadge.Text = "Snapshot copied";
+    }
+}
