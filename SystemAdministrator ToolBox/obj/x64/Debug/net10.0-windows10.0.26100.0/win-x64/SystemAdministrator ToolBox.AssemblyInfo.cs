@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SystemAdministrator ToolBox")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe97c3ed9b32cfc557e3d9cb7c99eb5d9c3d20fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("SystemAdministrator ToolBox")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SystemAdministrator ToolBox")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -16,6 +16,5 @@
     <Import Project="$(NuGetPackageRoot)microsoft.windowsappsdk.ml\2.7.0\buildTransitive\Microsoft.WindowsAppSDK.ML.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.windowsappsdk.ml\2.7.0\buildTransitive\Microsoft.WindowsAppSDK.ML.targets')" />
     <Import Project="$(NuGetPackageRoot)microsoft.windowsappsdk.dwrite\2.7.0\buildTransitive\Microsoft.WindowsAppSDK.DWrite.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.windowsappsdk.dwrite\2.7.0\buildTransitive\Microsoft.WindowsAppSDK.DWrite.targets')" />
     <Import Project="$(NuGetPackageRoot)microsoft.windowsappsdk\2.7.0\buildTransitive\Microsoft.WindowsAppSDK.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.windowsappsdk\2.7.0\buildTransitive\Microsoft.WindowsAppSDK.targets')" />
-    <Import Project="$(NuGetPackageRoot)microsoft.windows.sdk.buildtools.winapp\0.8.0\buildTransitive\Microsoft.Windows.SDK.BuildTools.WinApp.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.windows.sdk.buildtools.winapp\0.8.0\buildTransitive\Microsoft.Windows.SDK.BuildTools.WinApp.targets')" />
   </ImportGroup>
 </Project>

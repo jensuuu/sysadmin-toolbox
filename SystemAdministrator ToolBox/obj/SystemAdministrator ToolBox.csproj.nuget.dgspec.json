@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Jensuuu\\source\\repos\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj": {}
+    "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Jensuuu\\source\\repos\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj": {
+    "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Jensuuu\\source\\repos\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj",
+        "projectUniqueName": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj",
         "projectName": "SystemAdministrator ToolBox",
-        "projectPath": "C:\\Users\\Jensuuu\\source\\repos\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj",
+        "projectPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj",
         "packagesPath": "C:\\Users\\Jensuuu\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Jensuuu\\source\\repos\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox\\obj\\",
+        "outputPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -56,10 +56,6 @@
               "target": "Package",
               "version": "[*, )"
             },
-            "Microsoft.Windows.SDK.BuildTools.WinApp": {
-              "target": "Package",
-              "version": "[*, )"
-            },
             "Microsoft.WindowsAppSDK": {
               "target": "Package",
               "version": "[*, )"
@@ -79,6 +75,10 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Crossgen2.win-x64",
               "version": "[10.0.15, 10.0.15]"
             },
             {

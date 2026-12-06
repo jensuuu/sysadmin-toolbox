@@ -10,28 +10,28 @@
     <PackageArchitecture>x64</PackageArchitecture>
     <PackageIdentityName>39507e4d-2165-4d06-a9c6-3f93266b2452</PackageIdentityName>
     <PackageIdentityPublisher>CN=Jensuuu</PackageIdentityPublisher>
-    <IntermediateOutputPath>C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\</IntermediateOutputPath>
+    <IntermediateOutputPath>C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\</IntermediateOutputPath>
     <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
     <PackageRegistrationPath></PackageRegistrationPath>
     <RemoveNonLayoutFiles>false</RemoveNonLayoutFiles>
     <DeployOptionalPackages>false</DeployOptionalPackages>
     <WindowsSdkPath>C:\Program Files %28x86%29\Windows Kits\10\</WindowsSdkPath>
-    <LayoutDir>C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\AppX</LayoutDir>
+    <LayoutDir>C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\AppX</LayoutDir>
   </PropertyGroup>
   <ItemGroup>
-    <AppXManifest Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\AppxManifest.xml">
+    <AppXManifest Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.runtimeconfig.json">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.runtimeconfig.json">
       <PackagePath>SystemAdministrator ToolBox.runtimeconfig.json</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\apphost.exe">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\apphost.exe">
       <PackagePath>SystemAdministrator ToolBox.exe</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.dll">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.dll">
       <PackagePath>SystemAdministrator ToolBox.dll</PackagePath>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Jensuuu\.nuget\packages\microsoft.netcore.app.runtime.win-x64\10.0.15\runtimes\win-x64\lib\net10.0\Microsoft.CSharp.dll">
@@ -724,43 +724,43 @@
     <AppxPackagedFile Include="C:\Users\Jensuuu\.nuget\packages\microsoft.web.webview2\1.0.3719.77\lib_manual\net8.0-windows10.0.17763.0\Microsoft.Web.WebView2.Core.Projection.dll">
       <PackagePath>Microsoft.Web.WebView2.Core.Projection.dll</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.deps.json">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.deps.json">
       <PackagePath>SystemAdministrator ToolBox.deps.json</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.runtimeconfig.dev.json">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\SystemAdministrator ToolBox.runtimeconfig.dev.json">
       <PackagePath>SystemAdministrator ToolBox.runtimeconfig.dev.json</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\AppIcon.ico">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\AppIcon.ico">
       <PackagePath>Assets\AppIcon.ico</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\LockScreenLogo.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\LockScreenLogo.scale-200.png">
       <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\SplashScreen.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\SplashScreen.scale-200.png">
       <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\Square150x150Logo.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\Square150x150Logo.scale-200.png">
       <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\Square44x44Logo.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\Square44x44Logo.scale-200.png">
       <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
       <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png">
       <PackagePath>Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\StoreLogo.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\StoreLogo.png">
       <PackagePath>Assets\StoreLogo.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\Assets\Wide310x150Logo.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Assets\Wide310x150Logo.scale-200.png">
       <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Jensuuu\.nuget\packages\microsoft.web.webview2\1.0.3719.77\build\..\lib\Microsoft.Web.WebView2.Core.winmd">
       <PackagePath>Microsoft.Web.WebView2.Core.winmd</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Jensuuu\source\repos\SystemAdministrator ToolBox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\resources.pri">
+    <AppxPackagedFile Include="C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
     </AppxPackagedFile>
   </ItemGroup>
