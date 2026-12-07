@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
+        "projectName": "SystemAdministratorToolbox",
+        "projectPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
+        "packagesPath": "C:\\Users\\Jensuuu\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\obj\\",
+        "projectStyle": "PackageReference",
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Jensuuu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "native"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "native": {
+            "framework": "native",
+            "targetAlias": "native",
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "native": {
+          "framework": "native",
+          "targetAlias": "native"
+        }
+      }
+    }
+  }
+}

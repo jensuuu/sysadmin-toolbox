@@ -1,0 +1,6 @@
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\installer\msi\SystemAdministratorToolbox.msi
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\installer\msi\SystemAdministratorToolbox.wixpdb
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox.Msi.wixproj.CoreCompileInputs.cache
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox.msi
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox.wixpdb
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox.Msi.wixproj.BindTracking-neutral.txt
