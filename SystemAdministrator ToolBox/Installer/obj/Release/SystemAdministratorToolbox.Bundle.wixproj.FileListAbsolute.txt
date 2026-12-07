@@ -1,6 +1,0 @@
-C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\installer\setup\SystemAdministratorToolbox-Setup.exe
-C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\installer\setup\SystemAdministratorToolbox-Setup.wixpdb
-C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox.Bundle.wixproj.CoreCompileInputs.cache
-C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox-Setup.exe
-C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox-Setup.wixpdb
-C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\Installer\obj\Release\SystemAdministratorToolbox.Bundle.wixproj.BindTracking.txt
