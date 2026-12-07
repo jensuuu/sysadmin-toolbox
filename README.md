@@ -2,4 +2,4 @@
 
 
 
-[![Build Windows installer](https://github.com/jensuuu/sysadmin-toolbox/actions/workflows/dotnet-desktop.yml/badge.svg?branch=main&event=release)](https://github.com/jensuuu/sysadmin-toolbox/actions/workflows/dotnet-desktop.yml)
+[![Build Windows installer](https://github.com/jensuuu/sysadmin-toolbox/actions/workflows/builder.yml/badge.svg?branch=main)](https://github.com/jensuuu/sysadmin-toolbox/actions/workflows/builder.yml)
