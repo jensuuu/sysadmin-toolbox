@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SystemAdministrator ToolBox")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ed12f87c64a306056ce66581bd010ce4f157dea3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a09c932104901775047c91334e46f83bb5a6347")]
 [assembly: System.Reflection.AssemblyProductAttribute("SystemAdministrator ToolBox")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SystemAdministrator ToolBox")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

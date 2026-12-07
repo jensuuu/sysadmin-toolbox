@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "HczYwIVZr5w=",
+  "dgSpecHash": "Hs24EumLQSY=",
   "success": true,
   "projectFilePath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\SystemAdministrator ToolBox.csproj",
   "expectedPackageFiles": [
@@ -23,7 +23,6 @@
     "C:\\Users\\Jensuuu\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.15\\microsoft.netcore.app.runtime.win-x64.10.0.15.nupkg.sha512",
     "C:\\Users\\Jensuuu\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.15\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.15.nupkg.sha512",
     "C:\\Users\\Jensuuu\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.15\\microsoft.aspnetcore.app.runtime.win-x64.10.0.15.nupkg.sha512",
-    "C:\\Users\\Jensuuu\\.nuget\\packages\\microsoft.netcore.app.crossgen2.win-x64\\10.0.15\\microsoft.netcore.app.crossgen2.win-x64.10.0.15.nupkg.sha512",
     "C:\\Users\\Jensuuu\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.26100.87\\microsoft.windows.sdk.net.ref.10.0.26100.87.nupkg.sha512"
   ],
   "logs": []

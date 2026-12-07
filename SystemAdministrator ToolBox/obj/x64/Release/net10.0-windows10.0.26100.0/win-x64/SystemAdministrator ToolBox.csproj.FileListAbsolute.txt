@@ -574,3 +574,8 @@ C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj
 C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj\x64\Release\net10.0-windows10.0.26100.0\win-x64\Microsoft.WindowsAppRuntime.pri.xml
 C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj\x64\Release\net10.0-windows10.0.26100.0\win-x64\Microsoft.UI.Xaml.Controls.pri.xml
 C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\obj\x64\Release\net10.0-windows10.0.26100.0\win-x64\Microsoft.Windows.Workloads.pri.xml
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Release\net10.0-windows10.0.26100.0\win-x64\Assets\AppIcon.png
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Release\net10.0-windows10.0.26100.0\win-x64\Assets\InstallerLogo.png
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Release\net10.0-windows10.0.26100.0\win-x64\Assets\Square150x150Logo.png
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Release\net10.0-windows10.0.26100.0\win-x64\Assets\Square44x44Logo.png
+C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\bin\x64\Release\net10.0-windows10.0.26100.0\win-x64\Assets\Wide310x150Logo.png

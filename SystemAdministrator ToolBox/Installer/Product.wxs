@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package
+      Name="SystemAdministrator Toolbox"
+      Manufacturer="SystemAdministrator Toolbox"
+      Version="$(var.ProductVersion)"
+      UpgradeCode="B5E5D6A9-5CF2-4A59-8A9D-DFE1B7D52B2E">
+
+    <SummaryInformation Description="Windows system administration toolbox" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of SystemAdministrator Toolbox is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Feature Id="MainFeature" Title="SystemAdministrator Toolbox" Level="1">
+      <ComponentGroupRef Id="ApplicationFiles" />
+      <ComponentRef Id="StartMenuShortcut" />
+    </Feature>
+
+    <StandardDirectory Id="ProgramFiles6432Folder">
+      <Directory Id="INSTALLFOLDER" Name="SystemAdministrator Toolbox" />
+    </StandardDirectory>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="ApplicationProgramsFolder" Name="SystemAdministrator Toolbox" />
+    </StandardDirectory>
+  </Package>
+
+  <Fragment>
+    <ComponentGroup Id="ApplicationFiles" Directory="INSTALLFOLDER">
+      <Files Include="$(var.PublishDir)\**" />
+    </ComponentGroup>
+
+    <Component Id="StartMenuShortcut" Directory="ApplicationProgramsFolder">
+      <Shortcut
+          Id="StartMenuShortcut"
+          Name="SystemAdministrator Toolbox"
+          Description="Windows system administration toolbox"
+          Target="[INSTALLFOLDER]SystemAdministrator ToolBox.exe"
+          WorkingDirectory="INSTALLFOLDER" />
+      <RemoveFolder Id="RemoveApplicationProgramsFolder" On="uninstall" />
+      <RegistryValue Root="HKCU" Key="Software\SystemAdministrator Toolbox" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+  </Fragment>
+</Wix>

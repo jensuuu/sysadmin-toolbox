@@ -1,0 +1,15 @@
+<Project Sdk="WixToolset.Sdk/6.0.2">
+  <PropertyGroup>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <OutputType>Package</OutputType>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <SuppressFileHashAndInfo>true</SuppressFileHashAndInfo>
+    <SuppressIces>ICE03</SuppressIces>
+    <OutputName>SystemAdministratorToolbox</OutputName>
+    <OutputPath>$(MSBuildThisFileDirectory)..\artifacts\installer\msi\</OutputPath>
+    <DefineConstants>PublishDir=$(PublishDir);ProductVersion=$(ProductVersion)</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Product.wxs" />
+  </ItemGroup>
+</Project>
