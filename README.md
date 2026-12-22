@@ -34,8 +34,7 @@ Run `SystemAdministratorToolbox-Setup.exe` (64-bit) or `SystemAdministratorToolb
 You need the .NET 10 SDK and an internet connection for packages.
 
 ```powershell
-.\Build.ps1 -Version 1.0.0.0 -Platform x64
-.\Build.ps1 -Version 1.0.0.0 -Platform x86
+.\Build.ps1 -Version VERSION -Platform All -Tag
 ```
 
 The installers are created in `SystemAdministrator ToolBox\artifacts\installer`.
@@ -76,8 +75,7 @@ Käivita `SystemAdministratorToolbox-Setup.exe` (64-bitine) või `SystemAdminist
 Vajad .NET 10 SDK-d ja pakettide allalaadimiseks internetiühendust.
 
 ```powershell
-.\Build.ps1 -Version 1.0.0.0 -Platform x64
-.\Build.ps1 -Version 1.0.0.0 -Platform x86
+.\Build.ps1 -Version VERSION -Platform All -Tag
 ```
 
 Paigaldusfailid tekivad kausta `SystemAdministrator ToolBox\artifacts\installer`.
