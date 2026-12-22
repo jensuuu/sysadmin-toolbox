@@ -18,7 +18,12 @@ permissions:
 
 jobs:
   build-installer:
+    name: Build ${{ matrix.platform }}
     runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [x64, x86]
 
     steps:
       - name: Checkout
@@ -36,17 +41,19 @@ jobs:
         run: |
           if ($env:GITHUB_EVENT_NAME -eq 'workflow_dispatch') {
             $version = $env:MANUAL_VERSION
+          } elseif ($env:GITHUB_REF -notlike 'refs/tags/*') {
+            $version = '1.0.0.0'
           } else {
             $version = $env:GITHUB_REF_NAME -replace '^v', ''
             if ($version -notmatch '^\d+\.\d+\.\d+\.\d+$') { $version = "$version.0" }
           }
           if ($version -notmatch '^\d+\.\d+\.\d+\.\d+$') { throw "Invalid version: $version" }
-          & ".\SystemAdministrator ToolBox\Build.ps1" -Version $version -Platform x64
+          & ".\SystemAdministrator ToolBox\Build.ps1" -Version $version -Platform ${{ matrix.platform }}
 
       - name: Upload installer artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: SystemAdministratorToolbox-installers
+          name: SystemAdministratorToolbox-installers-${{ matrix.platform }}
           path: SystemAdministrator ToolBox/artifacts/installer/**/*
 
       - name: Attach installers to GitHub Release
@@ -54,5 +61,5 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            SystemAdministrator ToolBox/artifacts/installer/msi/SystemAdministratorToolbox.msi
-            SystemAdministrator ToolBox/artifacts/installer/setup/SystemAdministratorToolbox-Setup.exe
+            SystemAdministrator ToolBox/artifacts/installer/*/*.msi
+            SystemAdministrator ToolBox/artifacts/installer/*/*.exe

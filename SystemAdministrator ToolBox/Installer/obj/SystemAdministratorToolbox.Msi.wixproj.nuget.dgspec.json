@@ -8,7 +8,7 @@
       "version": "1.0.0",
       "restore": {
         "projectUniqueName": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
-        "projectName": "SystemAdministratorToolbox",
+        "projectName": "SystemAdministratorToolbox-x86",
         "projectPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
         "packagesPath": "C:\\Users\\Jensuuu\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\obj\\",

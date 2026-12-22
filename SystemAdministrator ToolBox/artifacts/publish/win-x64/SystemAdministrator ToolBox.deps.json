@@ -9,7 +9,7 @@
     ".NETCoreApp,Version=v10.0/win-x64": {
       "SystemAdministrator ToolBox/1.0.0": {
         "dependencies": {
-          "Microsoft.WindowsAppSDK": "2.7.0",
+          "Microsoft.WindowsAppSDK": "2.7.2",
           "Microsoft.Web.WebView2.Core.Projection": "1.0.3719.77",
           "runtimepack.Microsoft.NETCore.App.Runtime.win-x64": "10.0.15",
           "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.26100.87"
@@ -777,7 +777,7 @@
           }
         }
       },
-      "Microsoft.Windows.AI.MachineLearning/2.5.96": {
+      "Microsoft.Windows.AI.MachineLearning/2.5.103": {
         "dependencies": {
           "System.Numerics.Tensors": "9.0.0"
         },
@@ -788,8 +788,8 @@
             "localPath": "Microsoft.ML.OnnxRuntime.dll"
           },
           "lib/net8.0-windows10.0.17763.0/Microsoft.Windows.AI.MachineLearning.Projection.dll": {
-            "assemblyVersion": "2.5.96.5615",
-            "fileVersion": "2.5.96.5615",
+            "assemblyVersion": "2.5.103.17196",
+            "fileVersion": "2.5.103.17196",
             "localPath": "Microsoft.Windows.AI.MachineLearning.Projection.dll"
           }
         },
@@ -799,7 +799,7 @@
             "localPath": "DirectML.dll"
           },
           "runtimes/win-x64/native/Microsoft.Windows.AI.MachineLearning.dll": {
-            "fileVersion": "2.5.96.5615",
+            "fileVersion": "2.5.103.17196",
             "localPath": "Microsoft.Windows.AI.MachineLearning.dll"
           },
           "runtimes/win-x64/native/onnxruntime.dll": {
@@ -808,62 +808,62 @@
           }
         }
       },
-      "Microsoft.WindowsAppSDK/2.7.0": {
+      "Microsoft.WindowsAppSDK/2.7.2": {
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0",
-          "Microsoft.WindowsAppSDK.ML": "2.7.0",
-          "Microsoft.WindowsAppSDK.Search": "2.7.0",
-          "Microsoft.WindowsAppSDK.Widgets": "2.7.0",
-          "Microsoft.WindowsAppSDK.WinUI": "2.7.0"
+          "Microsoft.WindowsAppSDK.AI": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2",
+          "Microsoft.WindowsAppSDK.ML": "2.7.2",
+          "Microsoft.WindowsAppSDK.Search": "2.7.2",
+          "Microsoft.WindowsAppSDK.Widgets": "2.7.2",
+          "Microsoft.WindowsAppSDK.WinUI": "2.7.2"
         }
       },
-      "Microsoft.WindowsAppSDK.AI/2.7.0": {
+      "Microsoft.WindowsAppSDK.AI/2.7.2": {
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Graphics.Imaging.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Graphics.Imaging.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.ContentSafety.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.AI.ContentSafety.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Foundation.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.AI.Foundation.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Imaging.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.AI.Imaging.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.AI.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Text.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.AI.Text.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Video.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.AI.Video.Projection.dll"
           }
         }
       },
-      "Microsoft.WindowsAppSDK.Foundation/2.7.0": {
+      "Microsoft.WindowsAppSDK.Foundation/2.7.2": {
         "dependencies": {
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0"
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2"
         },
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Security.Authentication.OAuth.Projection.dll": {
@@ -973,7 +973,7 @@
           }
         }
       },
-      "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.0": {
+      "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.2": {
         "runtime": {
           "lib/net6.0-windows10.0.18362.0/Microsoft.InteractiveExperiences.Projection.dll": {
             "assemblyVersion": "10.0.0.0",
@@ -982,26 +982,26 @@
           }
         }
       },
-      "Microsoft.WindowsAppSDK.ML/2.7.0": {
+      "Microsoft.WindowsAppSDK.ML/2.7.2": {
         "dependencies": {
-          "Microsoft.Windows.AI.MachineLearning": "2.5.96",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.Windows.AI.MachineLearning": "2.5.103",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         }
       },
-      "Microsoft.WindowsAppSDK.Search/2.7.0": {
+      "Microsoft.WindowsAppSDK.Search/2.7.2": {
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.WindowsAppSDK.AI": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Search.Projection.dll": {
-            "assemblyVersion": "2.5.6047.33643",
-            "fileVersion": "12.7.0.0",
+            "assemblyVersion": "2.5.6054.11551",
+            "fileVersion": "12.7.2.0",
             "localPath": "Microsoft.Windows.Search.Projection.dll"
           }
         }
       },
-      "Microsoft.WindowsAppSDK.Widgets/2.7.0": {
+      "Microsoft.WindowsAppSDK.Widgets/2.7.2": {
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Widgets.Projection.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -1010,11 +1010,11 @@
           }
         }
       },
-      "Microsoft.WindowsAppSDK.WinUI/2.7.0": {
+      "Microsoft.WindowsAppSDK.WinUI/2.7.2": {
         "dependencies": {
           "Microsoft.Web.WebView2": "1.0.3719.77",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0"
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2"
         },
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.WinUI.dll": {
@@ -1066,68 +1066,68 @@
       "path": "microsoft.web.webview2/1.0.3719.77",
       "hashPath": "microsoft.web.webview2.1.0.3719.77.nupkg.sha512"
     },
-    "Microsoft.Windows.AI.MachineLearning/2.5.96": {
+    "Microsoft.Windows.AI.MachineLearning/2.5.103": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-nEigqZy0jJu0G0qTcqjOXJ1LtooPJvHt+w3NxrSInAmIYHiMqtUX9oRIVBllqZWR2omOYrwYRfMmvaYpgP3U0A==",
-      "path": "microsoft.windows.ai.machinelearning/2.5.96",
-      "hashPath": "microsoft.windows.ai.machinelearning.2.5.96.nupkg.sha512"
+      "sha512": "sha512-RgkGZ7jSxZCtg72QmOAWypGdChHKB3rIv+lMwORhoxrrlZWkYoO3EkY2msCDq9u31kkWfdZ8I4TygYV+X48wwg==",
+      "path": "microsoft.windows.ai.machinelearning/2.5.103",
+      "hashPath": "microsoft.windows.ai.machinelearning.2.5.103.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK/2.7.0": {
+    "Microsoft.WindowsAppSDK/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Mak/KDVN/R3RVK1CVqixh9ervg2vahr7wihqlzJ7lAMVoC10/reCgpqyJGSEe2cKlPeqeF3+ECMJBcyKxmkVNA==",
-      "path": "microsoft.windowsappsdk/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.2.7.0.nupkg.sha512"
+      "sha512": "sha512-EgwbHXCnimZNTVc66Byykccoiq4RFD7RD0FWI+eoKtWPeAFrVK5O4KP+H0kI+WkO9c/qbAXPBUrJsDXNAN9oIw==",
+      "path": "microsoft.windowsappsdk/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.AI/2.7.0": {
+    "Microsoft.WindowsAppSDK.AI/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-a40WYnCZdTsRcUvgtcHiAexbNvzEtTUYrRVPjFLmZVOIwqmlsLmyKZ4e9aaAdmKDh/MAIlLCQegIImYzT9RlIQ==",
-      "path": "microsoft.windowsappsdk.ai/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.ai.2.7.0.nupkg.sha512"
+      "sha512": "sha512-PZui6EnJBhntWbU1ycEjW9+nbkKT2Q8fYRD8anpb5T7AV5kahKRZ239sbXKV9dJqGeaLveWkEnUzz1ajh0Jzkw==",
+      "path": "microsoft.windowsappsdk.ai/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.ai.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.Foundation/2.7.0": {
+    "Microsoft.WindowsAppSDK.Foundation/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-20RAdyrhDL5i5T1kHaIWzDf8oDQ8SiKSCuAVje0Y4zFKLO/OSlxoTl2omjl43CEvEbRm7A+T6CxxfjUtj6rTjA==",
-      "path": "microsoft.windowsappsdk.foundation/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.foundation.2.7.0.nupkg.sha512"
+      "sha512": "sha512-z650won19pptiQXR4qlYiCXmiDBMnVxPPEvp0HlOuYRAxZYX9LbjW0F+ZNbGNnNTwwWQIVNgIUj54rgHdDIq9A==",
+      "path": "microsoft.windowsappsdk.foundation/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.foundation.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.0": {
+    "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-J3RehOxm689NHJlmjAhCFmGZF6REyxU/gxFkKBJEeGxTLZ4uhTW3AG5oRH4QcA/zM5UUp8Al0wiqFYaBnqvvLw==",
-      "path": "microsoft.windowsappsdk.interactiveexperiences/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.interactiveexperiences.2.7.0.nupkg.sha512"
+      "sha512": "sha512-x0S1gMmlseseHdSa3fGii7iBwnaCoDT1hrovdigqs5y4cRFnM/sP9uavQIg2ScNXTigAYWMV7pfoLg/6HpQ5zA==",
+      "path": "microsoft.windowsappsdk.interactiveexperiences/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.interactiveexperiences.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.ML/2.7.0": {
+    "Microsoft.WindowsAppSDK.ML/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-AMkBN9nIf+XjfKsEN1N2fLQxfY3q+wWTyH3nRqAJ22Gsy6euWJb+z0KKrmVEVjT+TFB9ZrX4yHQZe9xMTN0zTQ==",
-      "path": "microsoft.windowsappsdk.ml/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.ml.2.7.0.nupkg.sha512"
+      "sha512": "sha512-c/WQN7EJ1rHXfLW9odm2uuiEneoSzZhL/h1EHyLqLRt4craBr49Zt5n1QBaPSx9ChI5vVpkBhD2E9ohFq40RjQ==",
+      "path": "microsoft.windowsappsdk.ml/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.ml.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.Search/2.7.0": {
+    "Microsoft.WindowsAppSDK.Search/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-VKYN3PkIwuf2JZLh8tGc3tmDf29NrmqAJiNDlF86hJR2gOXgW07e9+3QfdRF+gka5hzCwBILfkZTlBChgxGGgw==",
-      "path": "microsoft.windowsappsdk.search/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.search.2.7.0.nupkg.sha512"
+      "sha512": "sha512-fl3nYUcVRJ9JhyQ4ly1MRNjeMvwoHzEDdQp7rHrwxOvLdu7DKk8SiuLgzBqlQRS7im8IKm6Q+m4aCOfOCdQbCQ==",
+      "path": "microsoft.windowsappsdk.search/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.search.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.Widgets/2.7.0": {
+    "Microsoft.WindowsAppSDK.Widgets/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-7XJDJekeKnnJvY5PjGMdScgZh7u2XHPqLW/D4POocnkfCqKaSI2Cu2Q61v+jcIjfMuNb5dxVe3EnSQsyzfOOvQ==",
-      "path": "microsoft.windowsappsdk.widgets/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.widgets.2.7.0.nupkg.sha512"
+      "sha512": "sha512-QpqV+pIAc5hhs+btK3YTCyDsWiJaTGE41jSIyxgJ4YGG1sZkEq6fewhCTqzWx4iNASyPXQjttlT/KpqAdhoP4g==",
+      "path": "microsoft.windowsappsdk.widgets/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.widgets.2.7.2.nupkg.sha512"
     },
-    "Microsoft.WindowsAppSDK.WinUI/2.7.0": {
+    "Microsoft.WindowsAppSDK.WinUI/2.7.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-6Pit9KmeSKLpLlUUR8TSWIRdos4V8ilsz7eaOf8o9H2555lTBtQgQyQR4LjXf1EDcAe4EYocQ+YDipe0pbQrpA==",
-      "path": "microsoft.windowsappsdk.winui/2.7.0",
-      "hashPath": "microsoft.windowsappsdk.winui.2.7.0.nupkg.sha512"
+      "sha512": "sha512-wTQLN18Ft4Y8/l+DF7xFQ6JUwdszBu8EcLofYya3787/GaOjqWku7bxOmbTNWn+SVpUCFa+ZbAXgXc38C3E1GQ==",
+      "path": "microsoft.windowsappsdk.winui/2.7.2",
+      "hashPath": "microsoft.windowsappsdk.winui.2.7.2.nupkg.sha512"
     },
     "System.Numerics.Tensors/9.0.0": {
       "type": "package",

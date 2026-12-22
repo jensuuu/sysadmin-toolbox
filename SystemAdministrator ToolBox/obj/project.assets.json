@@ -22,7 +22,7 @@
           }
         }
       },
-      "Microsoft.Windows.AI.MachineLearning/2.5.96": {
+      "Microsoft.Windows.AI.MachineLearning/2.5.103": {
         "type": "package",
         "dependencies": {
           "System.Numerics.Tensors": "9.0.0"
@@ -96,30 +96,30 @@
           "buildTransitive/Microsoft.Windows.SDK.BuildTools.MSIX.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK/2.7.0": {
+      "Microsoft.WindowsAppSDK/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "2.7.0",
-          "Microsoft.WindowsAppSDK.Base": "[2.7.0]",
-          "Microsoft.WindowsAppSDK.DWrite": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0",
-          "Microsoft.WindowsAppSDK.ML": "2.7.0",
-          "Microsoft.WindowsAppSDK.Runtime": "[2.7.0]",
-          "Microsoft.WindowsAppSDK.Search": "2.7.0",
-          "Microsoft.WindowsAppSDK.Widgets": "2.7.0",
-          "Microsoft.WindowsAppSDK.WinUI": "2.7.0"
+          "Microsoft.WindowsAppSDK.AI": "2.7.2",
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.DWrite": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2",
+          "Microsoft.WindowsAppSDK.ML": "2.7.2",
+          "Microsoft.WindowsAppSDK.Runtime": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.Search": "2.7.2",
+          "Microsoft.WindowsAppSDK.Widgets": "2.7.2",
+          "Microsoft.WindowsAppSDK.WinUI": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.AI/2.7.0": {
+      "Microsoft.WindowsAppSDK.AI/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Graphics.Imaging.Projection.dll": {
@@ -172,7 +172,7 @@
           "buildTransitive/Microsoft.WindowsAppSDK.AI.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Base/2.7.0": {
+      "Microsoft.WindowsAppSDK.Base/2.7.2": {
         "type": "package",
         "dependencies": {
           "Microsoft.Windows.SDK.BuildTools": "10.0.26100.4654",
@@ -183,21 +183,21 @@
           "buildTransitive/Microsoft.WindowsAppSDK.Base.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.DWrite/2.7.0": {
+      "Microsoft.WindowsAppSDK.DWrite/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.DWrite.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.DWrite.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Foundation/2.7.0": {
+      "Microsoft.WindowsAppSDK.Foundation/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "[2.7.0, 3.0.0)",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.0, 3.0.0)"
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2, 3.0.0)",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.2, 3.0.0)"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Security.Authentication.OAuth.Projection.dll": {},
@@ -328,10 +328,10 @@
           }
         }
       },
-      "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.0": {
+      "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.18362.0/Microsoft.InteractiveExperiences.Projection.dll": {
@@ -348,34 +348,34 @@
           "buildTransitive/Microsoft.WindowsAppSDK.InteractiveExperiences.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.ML/2.7.0": {
+      "Microsoft.WindowsAppSDK.ML/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Windows.AI.MachineLearning": "[2.5.96, 3.0.0)",
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.Windows.AI.MachineLearning": "[2.5.103, 3.0.0)",
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.ML.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.ML.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Runtime/2.7.0": {
+      "Microsoft.WindowsAppSDK.Runtime/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.Runtime.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.Runtime.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Search/2.7.0": {
+      "Microsoft.WindowsAppSDK.Search/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "[2.7.0]",
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.WindowsAppSDK.AI": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Search.Projection.dll": {}
@@ -388,10 +388,10 @@
           "buildTransitive/Microsoft.WindowsAppSDK.Search.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Widgets/2.7.0": {
+      "Microsoft.WindowsAppSDK.Widgets/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Widgets.Projection.dll": {
@@ -408,13 +408,13 @@
           "buildTransitive/Microsoft.WindowsAppSDK.Widgets.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.WinUI/2.7.0": {
+      "Microsoft.WindowsAppSDK.WinUI/2.7.2": {
         "type": "package",
         "dependencies": {
           "Microsoft.Web.WebView2": "1.0.3719.77",
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.WinUI.dll": {
@@ -448,17 +448,17 @@
         }
       }
     },
-    "net10.0-windows10.0.26100.0/win-x64": {
+    "net10.0-windows10.0.26100.0/win-x86": {
       "Microsoft.Web.WebView2/1.0.3719.77": {
         "type": "package",
         "native": {
-          "runtimes/win-x64/native/WebView2Loader.dll": {}
+          "runtimes/win-x86/native/WebView2Loader.dll": {}
         },
         "build": {
           "buildTransitive/Microsoft.Web.WebView2.targets": {}
         }
       },
-      "Microsoft.Windows.AI.MachineLearning/2.5.96": {
+      "Microsoft.Windows.AI.MachineLearning/2.5.103": {
         "type": "package",
         "dependencies": {
           "System.Numerics.Tensors": "9.0.0"
@@ -474,11 +474,6 @@
           "lib/net8.0-windows10.0.17763.0/Microsoft.Windows.AI.MachineLearning.Projection.dll": {
             "related": ".xml"
           }
-        },
-        "native": {
-          "runtimes/win-x64/native/DirectML.dll": {},
-          "runtimes/win-x64/native/Microsoft.Windows.AI.MachineLearning.dll": {},
-          "runtimes/win-x64/native/onnxruntime.dll": {}
         },
         "build": {
           "buildTransitive/Microsoft.Windows.AI.MachineLearning.props": {},
@@ -499,30 +494,30 @@
           "buildTransitive/Microsoft.Windows.SDK.BuildTools.MSIX.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK/2.7.0": {
+      "Microsoft.WindowsAppSDK/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "2.7.0",
-          "Microsoft.WindowsAppSDK.Base": "[2.7.0]",
-          "Microsoft.WindowsAppSDK.DWrite": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0",
-          "Microsoft.WindowsAppSDK.ML": "2.7.0",
-          "Microsoft.WindowsAppSDK.Runtime": "[2.7.0]",
-          "Microsoft.WindowsAppSDK.Search": "2.7.0",
-          "Microsoft.WindowsAppSDK.Widgets": "2.7.0",
-          "Microsoft.WindowsAppSDK.WinUI": "2.7.0"
+          "Microsoft.WindowsAppSDK.AI": "2.7.2",
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.DWrite": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2",
+          "Microsoft.WindowsAppSDK.ML": "2.7.2",
+          "Microsoft.WindowsAppSDK.Runtime": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.Search": "2.7.2",
+          "Microsoft.WindowsAppSDK.Widgets": "2.7.2",
+          "Microsoft.WindowsAppSDK.WinUI": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.AI/2.7.0": {
+      "Microsoft.WindowsAppSDK.AI/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Graphics.Imaging.Projection.dll": {
@@ -575,7 +570,7 @@
           "buildTransitive/Microsoft.WindowsAppSDK.AI.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Base/2.7.0": {
+      "Microsoft.WindowsAppSDK.Base/2.7.2": {
         "type": "package",
         "dependencies": {
           "Microsoft.Windows.SDK.BuildTools": "10.0.26100.4654",
@@ -586,21 +581,21 @@
           "buildTransitive/Microsoft.WindowsAppSDK.Base.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.DWrite/2.7.0": {
+      "Microsoft.WindowsAppSDK.DWrite/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.DWrite.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.DWrite.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Foundation/2.7.0": {
+      "Microsoft.WindowsAppSDK.Foundation/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "[2.7.0, 3.0.0)",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.0, 3.0.0)"
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2, 3.0.0)",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.2, 3.0.0)"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Security.Authentication.OAuth.Projection.dll": {},
@@ -693,18 +688,18 @@
           "lib/net6.0-windows10.0.17763.0/Microsoft.WindowsAppRuntime.Bootstrap.Net.dll": {}
         },
         "native": {
-          "runtimes/win-x64/native/Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll": {},
-          "runtimes/win-x64/native/Microsoft.WindowsAppRuntime.Bootstrap.dll": {}
+          "runtimes/win-x86/native/Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll": {},
+          "runtimes/win-x86/native/Microsoft.WindowsAppRuntime.Bootstrap.dll": {}
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.Foundation.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.Foundation.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.0": {
+      "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.18362.0/Microsoft.InteractiveExperiences.Projection.dll": {
@@ -721,34 +716,34 @@
           "buildTransitive/Microsoft.WindowsAppSDK.InteractiveExperiences.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.ML/2.7.0": {
+      "Microsoft.WindowsAppSDK.ML/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Windows.AI.MachineLearning": "[2.5.96, 3.0.0)",
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.Windows.AI.MachineLearning": "[2.5.103, 3.0.0)",
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.ML.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.ML.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Runtime/2.7.0": {
+      "Microsoft.WindowsAppSDK.Runtime/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.Runtime.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.Runtime.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Search/2.7.0": {
+      "Microsoft.WindowsAppSDK.Search/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "[2.7.0]",
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0"
+          "Microsoft.WindowsAppSDK.AI": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Search.Projection.dll": {}
@@ -761,10 +756,10 @@
           "buildTransitive/Microsoft.WindowsAppSDK.Search.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.Widgets/2.7.0": {
+      "Microsoft.WindowsAppSDK.Widgets/2.7.2": {
         "type": "package",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Widgets.Projection.dll": {
@@ -781,13 +776,13 @@
           "buildTransitive/Microsoft.WindowsAppSDK.Widgets.targets": {}
         }
       },
-      "Microsoft.WindowsAppSDK.WinUI/2.7.0": {
+      "Microsoft.WindowsAppSDK.WinUI/2.7.2": {
         "type": "package",
         "dependencies": {
           "Microsoft.Web.WebView2": "1.0.3719.77",
-          "Microsoft.WindowsAppSDK.Base": "2.7.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.7.0",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.0"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2"
         },
         "compile": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.WinUI.dll": {
@@ -920,10 +915,10 @@
         "tools/wv2winrt/zh-Hant/System.CommandLine.resources.dll"
       ]
     },
-    "Microsoft.Windows.AI.MachineLearning/2.5.96": {
-      "sha512": "nEigqZy0jJu0G0qTcqjOXJ1LtooPJvHt+w3NxrSInAmIYHiMqtUX9oRIVBllqZWR2omOYrwYRfMmvaYpgP3U0A==",
+    "Microsoft.Windows.AI.MachineLearning/2.5.103": {
+      "sha512": "RgkGZ7jSxZCtg72QmOAWypGdChHKB3rIv+lMwORhoxrrlZWkYoO3EkY2msCDq9u31kkWfdZ8I4TygYV+X48wwg==",
       "type": "package",
-      "path": "microsoft.windows.ai.machinelearning/2.5.96",
+      "path": "microsoft.windows.ai.machinelearning/2.5.103",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -976,7 +971,7 @@
         "license.txt",
         "metadata/Microsoft.Windows.AI.MachineLearning.winmd",
         "metadata/Microsoft.Windows.AI.MachineLearning.xml",
-        "microsoft.windows.ai.machinelearning.2.5.96.nupkg.sha512",
+        "microsoft.windows.ai.machinelearning.2.5.103.nupkg.sha512",
         "microsoft.windows.ai.machinelearning.nuspec",
         "runtimes/win-arm64/native/DirectML.dll",
         "runtimes/win-arm64/native/Microsoft.Windows.AI.MachineLearning.dll",
@@ -1261,10 +1256,10 @@
         "tools/net6.0/Newtonsoft.Json.dll"
       ]
     },
-    "Microsoft.WindowsAppSDK/2.7.0": {
-      "sha512": "Mak/KDVN/R3RVK1CVqixh9ervg2vahr7wihqlzJ7lAMVoC10/reCgpqyJGSEe2cKlPeqeF3+ECMJBcyKxmkVNA==",
+    "Microsoft.WindowsAppSDK/2.7.2": {
+      "sha512": "EgwbHXCnimZNTVc66Byykccoiq4RFD7RD0FWI+eoKtWPeAFrVK5O4KP+H0kI+WkO9c/qbAXPBUrJsDXNAN9oIw==",
       "type": "package",
-      "path": "microsoft.windowsappsdk/2.7.0",
+      "path": "microsoft.windowsappsdk/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1279,14 +1274,14 @@
         "buildTransitive/native/Microsoft.WindowsAppSDK.props",
         "buildTransitive/native/Microsoft.WindowsAppSDK.targets",
         "license.txt",
-        "microsoft.windowsappsdk.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.nuspec"
       ]
     },
-    "Microsoft.WindowsAppSDK.AI/2.7.0": {
-      "sha512": "a40WYnCZdTsRcUvgtcHiAexbNvzEtTUYrRVPjFLmZVOIwqmlsLmyKZ4e9aaAdmKDh/MAIlLCQegIImYzT9RlIQ==",
+    "Microsoft.WindowsAppSDK.AI/2.7.2": {
+      "sha512": "PZui6EnJBhntWbU1ycEjW9+nbkKT2Q8fYRD8anpb5T7AV5kahKRZ239sbXKV9dJqGeaLveWkEnUzz1ajh0Jzkw==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.ai/2.7.0",
+      "path": "microsoft.windowsappsdk.ai/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1332,7 +1327,7 @@
         "metadata/Microsoft.Windows.Vision.winmd",
         "metadata/Microsoft.Windows.Workloads.winmd",
         "metadata/Microsoft.Windows.Workloads.xml",
-        "microsoft.windowsappsdk.ai.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.ai.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.ai.nuspec",
         "runtimes-framework/package.appxfragment",
         "runtimes-framework/win-arm64/native/Microsoft.Asg.SemanticIndex.AiFabric.Compatibility.dll",
@@ -1452,10 +1447,10 @@
         "runtimes-framework/win-x64/native/workloads.stx.json"
       ]
     },
-    "Microsoft.WindowsAppSDK.Base/2.7.0": {
-      "sha512": "pz1xzq2mady89xuPbpsLrgVuB0v+bLZp8T4MJQu8d3HSimrrPPghEJmE6rqxvhAlk62iVjPhMZ9rVnhomCPmHQ==",
+    "Microsoft.WindowsAppSDK.Base/2.7.2": {
+      "sha512": "ltXVvJ/8ewrkDuJmv3fxP2xFzFy0vi/nAIC3EWpj3nJq3EBa3hYzGbemoQ+aPeIsThSxKFGZyC41f7Ue4dlwZw==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.base/2.7.0",
+      "path": "microsoft.windowsappsdk.base/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1478,14 +1473,14 @@
         "buildTransitive/native/Microsoft.WindowsAppSDK.Base.props",
         "buildTransitive/native/Microsoft.WindowsAppSDK.Base.targets",
         "license.txt",
-        "microsoft.windowsappsdk.base.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.base.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.base.nuspec"
       ]
     },
-    "Microsoft.WindowsAppSDK.DWrite/2.7.0": {
-      "sha512": "8p7Dq+KjbXBh29s/zbDmCauylblws9aF2px5T4q0wNDwiUaF5hKCyrPs3VU3ampO3kkZPSfn+FX0O0DAhLgnsg==",
+    "Microsoft.WindowsAppSDK.DWrite/2.7.2": {
+      "sha512": "8Yygq0sDPKMRESda0SBZ3DjDWV5NLcksVh80Z64jWS/woBYMzyzfnCcT1iqZYOuD0L6LWahgkJuSxTU38J/nJw==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.dwrite/2.7.0",
+      "path": "microsoft.windowsappsdk.dwrite/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1506,7 +1501,7 @@
         "lib/native/x64/DWriteCore.lib",
         "lib/native/x86/DWriteCore.lib",
         "license.txt",
-        "microsoft.windowsappsdk.dwrite.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.dwrite.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.dwrite.nuspec",
         "runtimes-framework/win-arm64/native/DWriteCore.dll",
         "runtimes-framework/win-arm64ec/native/DWriteCore.dll",
@@ -1514,10 +1509,10 @@
         "runtimes-framework/win-x86/native/DWriteCore.dll"
       ]
     },
-    "Microsoft.WindowsAppSDK.Foundation/2.7.0": {
-      "sha512": "20RAdyrhDL5i5T1kHaIWzDf8oDQ8SiKSCuAVje0Y4zFKLO/OSlxoTl2omjl43CEvEbRm7A+T6CxxfjUtj6rTjA==",
+    "Microsoft.WindowsAppSDK.Foundation/2.7.2": {
+      "sha512": "z650won19pptiQXR4qlYiCXmiDBMnVxPPEvp0HlOuYRAxZYX9LbjW0F+ZNbGNnNTwwWQIVNgIUj54rgHdDIq9A==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.foundation/2.7.0",
+      "path": "microsoft.windowsappsdk.foundation/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1661,7 +1656,7 @@
         "metadata/Microsoft.Windows.System.Power.xml",
         "metadata/Microsoft.Windows.System.winmd",
         "metadata/Microsoft.Windows.System.xml",
-        "microsoft.windowsappsdk.foundation.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.foundation.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.foundation.nuspec",
         "runtimes-framework/package.appxfragment",
         "runtimes-framework/win-arm64/native/DeploymentAgent.exe",
@@ -1702,10 +1697,10 @@
         "runtimes/win-x86/native/Microsoft.WindowsAppRuntime.Bootstrap.dll"
       ]
     },
-    "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.0": {
-      "sha512": "J3RehOxm689NHJlmjAhCFmGZF6REyxU/gxFkKBJEeGxTLZ4uhTW3AG5oRH4QcA/zM5UUp8Al0wiqFYaBnqvvLw==",
+    "Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.2": {
+      "sha512": "x0S1gMmlseseHdSa3fGii7iBwnaCoDT1hrovdigqs5y4cRFnM/sP9uavQIg2ScNXTigAYWMV7pfoLg/6HpQ5zA==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.interactiveexperiences/2.7.0",
+      "path": "microsoft.windowsappsdk.interactiveexperiences/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1780,7 +1775,7 @@
         "metadata/10.0.18362.0/Microsoft.Graphics.xml",
         "metadata/10.0.18362.0/Microsoft.UI.winmd",
         "metadata/10.0.18362.0/Microsoft.UI.xml",
-        "microsoft.windowsappsdk.interactiveexperiences.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.interactiveexperiences.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.interactiveexperiences.nuspec",
         "runtimes-framework/package.appxfragment",
         "runtimes-framework/win-arm64/native/CoreMessagingXP.dll",
@@ -1853,10 +1848,10 @@
         "runtimes-framework/win-x86/native/wuceffectsi.dll"
       ]
     },
-    "Microsoft.WindowsAppSDK.ML/2.7.0": {
-      "sha512": "AMkBN9nIf+XjfKsEN1N2fLQxfY3q+wWTyH3nRqAJ22Gsy6euWJb+z0KKrmVEVjT+TFB9ZrX4yHQZe9xMTN0zTQ==",
+    "Microsoft.WindowsAppSDK.ML/2.7.2": {
+      "sha512": "c/WQN7EJ1rHXfLW9odm2uuiEneoSzZhL/h1EHyLqLRt4craBr49Zt5n1QBaPSx9ChI5vVpkBhD2E9ohFq40RjQ==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.ml/2.7.0",
+      "path": "microsoft.windowsappsdk.ml/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1875,15 +1870,15 @@
         "include/WindowsMLAutoInitializer.SelfContained.cpp",
         "include/WindowsMLAutoInitializer.cpp",
         "license.txt",
-        "microsoft.windowsappsdk.ml.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.ml.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.ml.nuspec",
         "runtimes-framework/package.appxfragment"
       ]
     },
-    "Microsoft.WindowsAppSDK.Runtime/2.7.0": {
-      "sha512": "YAC/DDVctNWUbV50GGdu2tll72J+TzsEXykzjjLndaNk+ylPgT4VmZBBWhxzkIGIfxzUlzyVcBeQImcKttoGCQ==",
+    "Microsoft.WindowsAppSDK.Runtime/2.7.2": {
+      "sha512": "tG5OZiGzpaOwnNVHEb9YKTV7Zehaok0zTRY0qIdoEn1v+ESa8+/zsbvA/lfD1Q5y6bs+3XyX0ELBN58IzU6xWQ==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.runtime/2.7.0",
+      "path": "microsoft.windowsappsdk.runtime/2.7.2",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1909,7 +1904,7 @@
         "include/WindowsAppSDK-VersionInfo.cs",
         "include/WindowsAppSDK-VersionInfo.h",
         "license.txt",
-        "microsoft.windowsappsdk.runtime.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.runtime.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.runtime.nuspec",
         "tools/MSIX/win10-arm64/MSIX.inventory",
         "tools/MSIX/win10-arm64/Microsoft.WindowsAppRuntime.2.msix",
@@ -1930,10 +1925,10 @@
         "tools/MSIX/win10-x86/Microsoft.WindowsAppRuntime.Singleton.2.msix"
       ]
     },
-    "Microsoft.WindowsAppSDK.Search/2.7.0": {
-      "sha512": "VKYN3PkIwuf2JZLh8tGc3tmDf29NrmqAJiNDlF86hJR2gOXgW07e9+3QfdRF+gka5hzCwBILfkZTlBChgxGGgw==",
+    "Microsoft.WindowsAppSDK.Search/2.7.2": {
+      "sha512": "fl3nYUcVRJ9JhyQ4ly1MRNjeMvwoHzEDdQp7rHrwxOvLdu7DKk8SiuLgzBqlQRS7im8IKm6Q+m4aCOfOCdQbCQ==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.search/2.7.0",
+      "path": "microsoft.windowsappsdk.search/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1949,7 +1944,7 @@
         "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Search.Projection.dll",
         "license.txt",
         "metadata/Microsoft.Windows.Search.winmd",
-        "microsoft.windowsappsdk.search.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.search.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.search.nuspec",
         "runtimes-framework/package.appxfragment",
         "runtimes-framework/win-arm64/native/Microsoft.Windows.Search.dll",
@@ -1957,10 +1952,10 @@
         "runtimes-framework/win-x64/native/Microsoft.Windows.Search.dll"
       ]
     },
-    "Microsoft.WindowsAppSDK.Widgets/2.7.0": {
-      "sha512": "7XJDJekeKnnJvY5PjGMdScgZh7u2XHPqLW/D4POocnkfCqKaSI2Cu2Q61v+jcIjfMuNb5dxVe3EnSQsyzfOOvQ==",
+    "Microsoft.WindowsAppSDK.Widgets/2.7.2": {
+      "sha512": "QpqV+pIAc5hhs+btK3YTCyDsWiJaTGE41jSIyxgJ4YGG1sZkEq6fewhCTqzWx4iNASyPXQjttlT/KpqAdhoP4g==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.widgets/2.7.0",
+      "path": "microsoft.windowsappsdk.widgets/2.7.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1977,7 +1972,7 @@
         "license.txt",
         "metadata/Microsoft.Windows.Widgets.winmd",
         "metadata/Microsoft.Windows.Widgets.xml",
-        "microsoft.windowsappsdk.widgets.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.widgets.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.widgets.nuspec",
         "runtimes-framework/package.appxfragment",
         "runtimes-framework/win-arm64/native/Microsoft.Windows.Widgets.dll",
@@ -1986,10 +1981,10 @@
         "runtimes-framework/win-x86/native/Microsoft.Windows.Widgets.dll"
       ]
     },
-    "Microsoft.WindowsAppSDK.WinUI/2.7.0": {
-      "sha512": "6Pit9KmeSKLpLlUUR8TSWIRdos4V8ilsz7eaOf8o9H2555lTBtQgQyQR4LjXf1EDcAe4EYocQ+YDipe0pbQrpA==",
+    "Microsoft.WindowsAppSDK.WinUI/2.7.2": {
+      "sha512": "wTQLN18Ft4Y8/l+DF7xFQ6JUwdszBu8EcLofYya3787/GaOjqWku7bxOmbTNWn+SVpUCFa+ZbAXgXc38C3E1GQ==",
       "type": "package",
-      "path": "microsoft.windowsappsdk.winui/2.7.0",
+      "path": "microsoft.windowsappsdk.winui/2.7.2",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -2048,7 +2043,7 @@
         "metadata/Microsoft.UI.Text.xml",
         "metadata/Microsoft.UI.Xaml.winmd",
         "metadata/Microsoft.UI.Xaml.xml",
-        "microsoft.windowsappsdk.winui.2.7.0.nupkg.sha512",
+        "microsoft.windowsappsdk.winui.2.7.2.nupkg.sha512",
         "microsoft.windowsappsdk.winui.nuspec",
         "runtimes-framework/package.appxfragment",
         "runtimes-framework/win-arm64/native/Microsoft.UI.Xaml.Controls.dll",
@@ -2921,11 +2916,11 @@
         "warn": true,
         "downloadDependencies": [
           {
-            "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+            "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
             "version": "[10.0.15, 10.0.15]"
           },
           {
-            "name": "Microsoft.NETCore.App.Runtime.win-x64",
+            "name": "Microsoft.NETCore.App.Runtime.win-x86",
             "version": "[10.0.15, 10.0.15]"
           },
           {
@@ -2933,7 +2928,7 @@
             "version": "[10.0.26100.87, 10.0.26100.87]"
           },
           {
-            "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+            "name": "Microsoft.WindowsDesktop.App.Runtime.win-x86",
             "version": "[10.0.15, 10.0.15]"
           }
         ],
@@ -3223,7 +3218,7 @@
       }
     },
     "runtimes": {
-      "win-x64": {
+      "win-x86": {
         "#import": []
       }
     }

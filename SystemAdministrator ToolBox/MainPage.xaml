@@ -401,6 +401,15 @@
                         Click="PowerShell_Click"
                         Style="{StaticResource SubtleButtonStyle}"/>
                     <Button
+                        Content="WinUtil"
+                        Click="WinUtil_Click"
+                        Style="{StaticResource SubtleButtonStyle}"/>
+                    <Button
+                        x:Name="UpdateButton"
+                        Content="Check for updates"
+                        Click="Update_Click"
+                        Style="{StaticResource SubtleButtonStyle}"/>
+                    <Button
                         Content="Refresh system facts"
                         Click="Refresh_Click"
                         Style="{StaticResource SubtleButtonStyle}"/>
@@ -668,6 +677,21 @@
                                 </StackPanel>
                             </Border>
                         </Grid>
+
+                        <Border Style="{StaticResource SectionCardStyle}">
+                            <StackPanel Spacing="12">
+                                <TextBlock Text="PC specifications" Style="{StaticResource SectionTitleStyle}"/>
+                                <TextBlock
+                                    x:Name="SpecsText"
+                                    Text="Reading hardware…"
+                                    FontFamily="{StaticResource MonoFont}"
+                                    FontSize="12"
+                                    LineHeight="20"
+                                    TextWrapping="Wrap"
+                                    IsTextSelectionEnabled="True"
+                                    Foreground="{StaticResource TextSoftBrush}"/>
+                            </StackPanel>
+                        </Border>
                     </StackPanel>
 
                     <!-- Network -->

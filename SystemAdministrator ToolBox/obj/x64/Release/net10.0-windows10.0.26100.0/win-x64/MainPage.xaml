@@ -322,7 +322,7 @@
                         Margin="0,2,0,20"/>
                 </StackPanel>
 
-                <ListView x:ConnectionId='111'
+                <ListView x:ConnectionId='112'
                     x:Name="NavigationList"
                     Grid.Row="1"
                                                                       
@@ -396,11 +396,15 @@
                     BorderThickness="0,1,0,0"
                     Padding="0,18,0,0">
                     <TextBlock Text="QUICK ACTIONS" Style="{StaticResource CardLabelStyle}" Margin="0,0,0,4"/>
-                    <Button x:ConnectionId='112'
+                    <Button x:ConnectionId='113'
                         Content="Open PowerShell"
                                                 
                         Style="{StaticResource SubtleButtonStyle}"/>
-                    <Button x:ConnectionId='113'
+                    <Button x:ConnectionId='114'
+                        Content="WinUtil"
+                                             
+                        Style="{StaticResource SubtleButtonStyle}"/>
+                    <Button x:ConnectionId='115'
                         Content="Refresh system facts"
                                              
                         Style="{StaticResource SubtleButtonStyle}"/>
@@ -424,7 +428,7 @@
                 </Grid.ColumnDefinitions>
 
                 <StackPanel>
-                    <TextBlock x:ConnectionId='108'
+                    <TextBlock x:ConnectionId='109'
                         x:Name="PageEyebrow"
                         Text="OVERVIEW"
                         FontFamily="{StaticResource MonoFont}"
@@ -432,14 +436,14 @@
                         FontSize="11"
                         FontWeight="SemiBold"
                         CharacterSpacing="150"/>
-                    <TextBlock x:ConnectionId='109'
+                    <TextBlock x:ConnectionId='110'
                         x:Name="PageTitle"
                         Text="Administrator dashboard"
                         Foreground="{StaticResource TextBrush}"
                         FontSize="30"
                         FontWeight="Bold"
                         Margin="0,4,0,2"/>
-                    <TextBlock x:ConnectionId='110'
+                    <TextBlock x:ConnectionId='111'
                         x:Name="PageDescription"
                         Text="A fast, safe starting point for diagnosing and maintaining this Windows machine."
                         Foreground="{StaticResource MutedBrush}"
@@ -471,7 +475,7 @@
                                     Height="7"
                                     Fill="{StaticResource AccentBrush}"/>
                             </Grid>
-                            <TextBlock x:ConnectionId='107'
+                            <TextBlock x:ConnectionId='108'
                                 x:Name="HealthBadge"
                                 Text="Ready"
                                 Foreground="{StaticResource AccentBrush}"
@@ -480,7 +484,7 @@
                                 FontWeight="SemiBold"/>
                         </StackPanel>
                     </Border>
-                    <Button x:ConnectionId='106'
+                    <Button x:ConnectionId='107'
                         Content="↻  Refresh"
                                              
                         Style="{StaticResource NeonButtonStyle}"/>
@@ -492,14 +496,14 @@
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="Auto"/>
                 </Grid.ColumnDefinitions>
-                <TextBox x:ConnectionId='104'
+                <TextBox x:ConnectionId='105'
                     x:Name="SearchBox"
                     PlaceholderText="Search tools, commands, or tasks…"
                                                        
                     Width="440"
                     HorizontalAlignment="Left"
                     Style="{StaticResource SearchBoxStyle}"/>
-                <TextBlock x:ConnectionId='105'
+                <TextBlock x:ConnectionId='106'
                     x:Name="SearchHint"
                     Grid.Column="1"
                     Text="Search is ready"
@@ -522,7 +526,7 @@
                         Style="{StaticResource SectionCardStyle}">
                         <StackPanel Spacing="12">
                             <TextBlock Text="SEARCH RESULTS" Style="{StaticResource CardLabelStyle}"/>
-                            <ListView x:ConnectionId='103'
+                            <ListView x:ConnectionId='104'
                                 x:Name="SearchResultsList"
                                 IsItemClickEnabled="True"
                                                                        
@@ -544,11 +548,11 @@
                             <Border Grid.Column="0" Style="{StaticResource MetricCardStyle}">
                                 <StackPanel>
                                     <TextBlock Text="COMPUTER" Style="{StaticResource CardLabelStyle}"/>
-                                    <TextBlock x:ConnectionId='101'
+                                    <TextBlock x:ConnectionId='102'
                                         x:Name="ComputerNameText"
                                         Text="Loading…"
                                         Style="{StaticResource MetricValueStyle}"/>
-                                    <TextBlock x:ConnectionId='102'
+                                    <TextBlock x:ConnectionId='103'
                                         x:Name="ComputerDetailText"
                                         Style="{StaticResource CardDetailStyle}"/>
                                 </StackPanel>
@@ -557,11 +561,11 @@
                             <Border Grid.Column="1" Style="{StaticResource MetricCardStyle}">
                                 <StackPanel>
                                     <TextBlock Text="CURRENT USER" Style="{StaticResource CardLabelStyle}"/>
-                                    <TextBlock x:ConnectionId='99'
+                                    <TextBlock x:ConnectionId='100'
                                         x:Name="UserNameText"
                                         Text="Loading…"
                                         Style="{StaticResource MetricValueStyle}"/>
-                                    <TextBlock x:ConnectionId='100'
+                                    <TextBlock x:ConnectionId='101'
                                         x:Name="UserDetailText"
                                         Style="{StaticResource CardDetailStyle}"/>
                                 </StackPanel>
@@ -570,11 +574,11 @@
                             <Border Grid.Column="2" Style="{StaticResource MetricCardStyle}">
                                 <StackPanel>
                                     <TextBlock Text="OPERATING SYSTEM" Style="{StaticResource CardLabelStyle}"/>
-                                    <TextBlock x:ConnectionId='97'
+                                    <TextBlock x:ConnectionId='98'
                                         x:Name="OsText"
                                         Text="Loading…"
                                         Style="{StaticResource MetricValueStyle}"/>
-                                    <TextBlock x:ConnectionId='98'
+                                    <TextBlock x:ConnectionId='99'
                                         x:Name="OsDetailText"
                                         Style="{StaticResource CardDetailStyle}"/>
                                 </StackPanel>
@@ -606,37 +610,37 @@
                                             <RowDefinition Height="Auto"/>
                                         </Grid.RowDefinitions>
 
-                                        <Button x:ConnectionId='91'
+                                        <Button x:ConnectionId='92'
                                             Content="Check activation"
                                             Tag="activation"
                                                                  
                                             Style="{StaticResource ToolButtonStyle}"/>
-                                        <Button x:ConnectionId='92'
+                                        <Button x:ConnectionId='93'
                                             Grid.Column="1"
                                             Content="Join / leave domain"
                                             Tag="domain"
                                                                  
                                             Style="{StaticResource ToolButtonStyle}"/>
-                                        <Button x:ConnectionId='93'
+                                        <Button x:ConnectionId='94'
                                             Grid.Row="1"
                                             Content="Manage local users"
                                             Tag="users"
                                                                  
                                             Style="{StaticResource ToolButtonStyle}"/>
-                                        <Button x:ConnectionId='94'
+                                        <Button x:ConnectionId='95'
                                             Grid.Row="1"
                                             Grid.Column="1"
                                             Content="Open Device Manager"
                                             Tag="devices"
                                                                  
                                             Style="{StaticResource ToolButtonStyle}"/>
-                                        <Button x:ConnectionId='95'
+                                        <Button x:ConnectionId='96'
                                             Grid.Row="2"
                                             Content="Windows Update"
                                             Tag="updates"
                                                                  
                                             Style="{StaticResource ToolButtonStyle}"/>
-                                        <Button x:ConnectionId='96'
+                                        <Button x:ConnectionId='97'
                                             Grid.Row="2"
                                             Grid.Column="1"
                                             Content="Event Viewer"
@@ -652,7 +656,7 @@
                                     <TextBlock
                                         Text="System snapshot"
                                         Style="{StaticResource SectionTitleStyle}"/>
-                                    <TextBlock x:ConnectionId='89'
+                                    <TextBlock x:ConnectionId='90'
                                         x:Name="SnapshotText"
                                         Text="Gathering system facts…"
                                         FontFamily="{StaticResource MonoFont}"
@@ -660,7 +664,7 @@
                                         Foreground="{StaticResource TextSoftBrush}"
                                         FontSize="12"
                                         LineHeight="20"/>
-                                    <Button x:ConnectionId='90'
+                                    <Button x:ConnectionId='91'
                                         Content="Copy snapshot"
                                                                   
                                         HorizontalAlignment="Left"
@@ -668,6 +672,21 @@
                                 </StackPanel>
                             </Border>
                         </Grid>
+
+                        <Border Style="{StaticResource SectionCardStyle}">
+                            <StackPanel Spacing="12">
+                                <TextBlock Text="PC specifications" Style="{StaticResource SectionTitleStyle}"/>
+                                <TextBlock x:ConnectionId='89'
+                                    x:Name="SpecsText"
+                                    Text="Reading hardware…"
+                                    FontFamily="{StaticResource MonoFont}"
+                                    FontSize="12"
+                                    LineHeight="20"
+                                    TextWrapping="Wrap"
+                                    IsTextSelectionEnabled="True"
+                                    Foreground="{StaticResource TextSoftBrush}"/>
+                            </StackPanel>
+                        </Border>
                     </StackPanel>
 
                     <!-- Network -->

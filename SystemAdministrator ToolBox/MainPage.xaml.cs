@@ -53,6 +53,7 @@ public sealed partial class MainPage : Page
         new("Disk Management", "Manage partitions and disks", "disk", "Storage & Performance"),
         new("Resource Monitor", "Inspect CPU, memory, disk, and network load", "resmon", "Storage & Performance"),
         new("Windows Security", "Open Defender and security controls", "security", "Security"),
+        new("WinUtil", "Run Chris Titus Tech's Windows Utility", "winutil", "PowerShell Actions"),
         new("Firewall", "Open Windows Defender Firewall with Advanced Security", "firewall", "Security")
     };
 
@@ -158,6 +159,7 @@ public sealed partial class MainPage : Page
         }
 
         RefreshSystemFacts();
+        _ = CheckForUpdatesAsync();
     }
 
     private void NavigationList_SelectionChanged(object sender, SelectionChangedEventArgs e)
@@ -235,6 +237,76 @@ public sealed partial class MainPage : Page
                               $"Membership context: {domain}\n" +
                               $"User: {domain}\\{user}";
         HealthBadge.Text = "Ready · facts refreshed";
+
+        _ = LoadSpecsAsync();
+    }
+
+    // Asks Windows (CIM) for hardware details; the generation is worked out from the CPU name
+    private const string SpecsScript = """
+        $ProgressPreference = 'SilentlyContinue'
+        [Console]::OutputEncoding = [Text.Encoding]::UTF8
+        $pc = Get-CimInstance Win32_ComputerSystem
+        $os = Get-CimInstance Win32_OperatingSystem
+        $board = Get-CimInstance Win32_BaseBoard
+        $bios = Get-CimInstance Win32_BIOS
+        "PC:          $($pc.Manufacturer) $($pc.Model)"
+        foreach ($cpu in Get-CimInstance Win32_Processor) {
+            $name = $cpu.Name.Trim()
+            $gen = 'Not detected from the name'
+            if ($name -match 'Ultra\s+\d\s+(\d)\d\d') { $gen = "Core Ultra Series $($Matches[1])" }
+            elseif ($name -match 'i[3579]-(\d{4,5})') {
+                $model = $Matches[1]
+                if ($model.Length -eq 5 -or $model.StartsWith('1')) { $gen = 'Intel generation ' + $model.Substring(0, 2) }
+                else { $gen = 'Intel generation ' + $model.Substring(0, 1) }
+            }
+            elseif ($name -match 'Ryzen.*?(\d)\d{3}') { $gen = "Ryzen $($Matches[1])000 series" }
+            "CPU:         $name"
+            "  Maker:     $($cpu.Manufacturer)"
+            "  Generation: $gen"
+            "  Cores:     $($cpu.NumberOfCores) cores / $($cpu.NumberOfLogicalProcessors) threads"
+            "  Max clock: $($cpu.MaxClockSpeed) MHz"
+            "  L3 cache:  $([math]::Round($cpu.L3CacheSize / 1024, 1)) MB"
+        }
+        "RAM:         $([math]::Round($pc.TotalPhysicalMemory / 1GB, 1)) GB usable"
+        foreach ($ram in Get-CimInstance Win32_PhysicalMemory) {
+            "  Module:    $([math]::Round($ram.Capacity / 1GB)) GB, $($ram.ConfiguredClockSpeed) MT/s, $($ram.Manufacturer) $($ram.PartNumber)"
+        }
+        foreach ($gpu in Get-CimInstance Win32_VideoController) {
+            "GPU:         $($gpu.Name) (driver $($gpu.DriverVersion))"
+        }
+        foreach ($disk in Get-CimInstance Win32_DiskDrive) {
+            "Disk:        $($disk.Model), $([math]::Round($disk.Size / 1GB)) GB"
+        }
+        "Motherboard: $($board.Manufacturer) $($board.Product)"
+        "BIOS:        $($bios.SMBIOSBIOSVersion)"
+        "OS:          $($os.Caption), build $($os.BuildNumber), $($os.OSArchitecture)"
+        """;
+
+    private async Task LoadSpecsAsync()
+    {
+        SpecsText.Text = "Reading hardware…";
+
+        try
+        {
+            var encoded = Convert.ToBase64String(Encoding.Unicode.GetBytes(SpecsScript));
+            var info = new ProcessStartInfo("powershell.exe", $"-NoProfile -NonInteractive -EncodedCommand {encoded}")
+            {
+                UseShellExecute = false,
+                CreateNoWindow = true,
+                RedirectStandardOutput = true,
+                StandardOutputEncoding = Encoding.UTF8
+            };
+
+            using var process = Process.Start(info)!;
+            var output = await process.StandardOutput.ReadToEndAsync();
+            await process.WaitForExitAsync();
+
+            SpecsText.Text = string.IsNullOrWhiteSpace(output) ? "Could not read hardware details." : output.TrimEnd();
+        }
+        catch (Exception ex)
+        {
+            SpecsText.Text = $"Could not read hardware details: {ex.Message}";
+        }
     }
 
     // Returns one line per ready drive with free and total space
@@ -267,6 +339,65 @@ public sealed partial class MainPage : Page
     private void PowerShell_Click(object sender, RoutedEventArgs e)
     {
         Launch("powershell.exe");
+    }
+
+    // Downloads and runs the latest WinUtil script, only after the user confirms
+    private async void WinUtil_Click(object sender, RoutedEventArgs e)
+    {
+        await ConfirmAndRunPowerShellAsync(
+            "WinUtil",
+            "This downloads the latest script from christitus.com and runs it as administrator. Continue?",
+            "irm https://christitus.com/win | iex");
+    }
+
+    private const string LatestReleaseApi = "https://api.github.com/repos/jensuuu/sysadmin-toolbox/releases/latest";
+    private const string LatestReleasePage = "https://github.com/jensuuu/sysadmin-toolbox/releases/latest";
+    private bool _updateAvailable;
+
+    // Opens the download page if an update was found, otherwise checks again
+    private async void Update_Click(object sender, RoutedEventArgs e)
+    {
+        if (_updateAvailable)
+        {
+            Launch(LatestReleasePage);
+            return;
+        }
+
+        HealthBadge.Text = "Checking for updates…";
+        HealthBadge.Text = await CheckForUpdatesAsync();
+    }
+
+    // Compares this app's version with the newest GitHub release and returns a status message
+    private async Task<string> CheckForUpdatesAsync()
+    {
+        try
+        {
+            using var client = new System.Net.Http.HttpClient { Timeout = TimeSpan.FromSeconds(10) };
+            // GitHub rejects requests without a User-Agent
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("SysAdmin-Toolbox");
+
+            var json = await client.GetStringAsync(LatestReleaseApi);
+            using var release = System.Text.Json.JsonDocument.Parse(json);
+            var tag = release.RootElement.GetProperty("tag_name").GetString() ?? string.Empty;
+
+            if (!Version.TryParse(tag.TrimStart('v', 'V'), out var latest)) return "Could not read the release version";
+
+            var current = typeof(App).Assembly.GetName().Version ?? new Version(1, 0, 0);
+
+            // Compare the first three numbers, the same way the installer does
+            var latestShort = new Version(latest.Major, latest.Minor, Math.Max(latest.Build, 0));
+            var currentShort = new Version(current.Major, current.Minor, Math.Max(current.Build, 0));
+
+            if (latestShort <= currentShort) return "You have the latest version";
+
+            _updateAvailable = true;
+            UpdateButton.Content = $"Update available ({tag})";
+            return "Update available";
+        }
+        catch (Exception)
+        {
+            return "Could not check for updates";
+        }
     }
 
     private void SearchBox_TextChanged(object sender, TextChangedEventArgs e)
@@ -334,6 +465,12 @@ public sealed partial class MainPage : Page
         {
             SelectNavigation("Windows");
             _ = RunPowerShellActionAsync(result.Tag);
+            return;
+        }
+
+        if (result.Tag == "winutil")
+        {
+            WinUtil_Click(this, new RoutedEventArgs());
             return;
         }
 
@@ -705,7 +842,7 @@ public sealed partial class MainPage : Page
     private void CopySnapshot_Click(object sender, RoutedEventArgs e)
     {
         var package = new DataPackage();
-        package.SetText(_snapshot);
+        package.SetText($"{_snapshot}\n\n{SpecsText.Text}");
         Clipboard.SetContent(package);
 
         HealthBadge.Text = "Snapshot copied";

@@ -8,6 +8,20 @@ Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolB
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\ar-SA\Microsoft.UI.Xaml.Phone.dll.mui
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\as-IN\Microsoft.ui.xaml.dll.mui
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\as-IN\Microsoft.UI.Xaml.Phone.dll.mui
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\AppIcon.ico
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\AppIcon.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\InstallerLogo.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\LockScreenLogo.scale-200.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\SplashScreen.scale-200.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Square150x150Logo.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Square150x150Logo.scale-200.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Square44x44Logo.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Square44x44Logo.scale-200.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Square44x44Logo.targetsize-24_altform-unplated.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\StoreLogo.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Wide310x150Logo.png
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\Assets\Wide310x150Logo.scale-200.png
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\az-Latn-AZ\Microsoft.ui.xaml.dll.mui
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\az-Latn-AZ\Microsoft.UI.Xaml.Phone.dll.mui
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\bg-BG\Microsoft.ui.xaml.dll.mui
@@ -481,6 +495,7 @@ Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolB
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\SystemAdministrator ToolBox.dll
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\SystemAdministrator ToolBox.exe
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\SystemAdministrator ToolBox.pdb
+Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\SystemAdministrator ToolBox.pri
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\SystemAdministrator ToolBox.runtimeconfig.json
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\ta-IN\Microsoft.ui.xaml.dll.mui
 Input	C:\Users\Jensuuu\Documents\KOOD\SysAdmin-Toolbox\SystemAdministrator ToolBox\artifacts\publish\win-x64\ta-IN\Microsoft.UI.Xaml.Phone.dll.mui
