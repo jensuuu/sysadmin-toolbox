@@ -1,4 +1,5 @@
 # SysAdmin Toolbox
+![alt text](image.png)
 
 [![Build Windows installer](https://github.com/jensuuu/sysadmin-toolbox/actions/workflows/release-installer.yml/badge.svg?branch=main)](https://github.com/jensuuu/sysadmin-toolbox/actions/workflows/release-installer.yml)
 
