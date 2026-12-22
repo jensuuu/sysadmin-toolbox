@@ -8,7 +8,7 @@
       "version": "1.0.0",
       "restore": {
         "projectUniqueName": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Bundle.wixproj",
-        "projectName": "SystemAdministratorToolbox-Setup-x86",
+        "projectName": "SystemAdministratorToolbox-Setup",
         "projectPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Bundle.wixproj",
         "packagesPath": "C:\\Users\\Jensuuu\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\obj\\",

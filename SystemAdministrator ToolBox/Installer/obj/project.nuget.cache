@@ -1,10 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "KsUL6kSwvkM=",
+  "dgSpecHash": "MP8rc23LjMk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Bundle.wixproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\Jensuuu\\.nuget\\packages\\wixtoolset.bal.wixext\\6.0.2\\wixtoolset.bal.wixext.6.0.2.nupkg.sha512"
-  ],
+  "projectFilePath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
+  "expectedPackageFiles": [],
   "logs": []
 }

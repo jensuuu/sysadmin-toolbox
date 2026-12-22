@@ -1,37 +1,11 @@
 {
   "version": 3,
   "targets": {
-    "native,Version=v0.0": {
-      "WixToolset.Bal.wixext/6.0.2": {
-        "type": "package",
-        "build": {
-          "build/WixToolset.Bal.wixext.targets": {}
-        }
-      }
-    }
+    "native,Version=v0.0": {}
   },
-  "libraries": {
-    "WixToolset.Bal.wixext/6.0.2": {
-      "sha512": "WeO0Qo28apmrEKQ+fEmWBEwnsez+4/B/NP5WnCnK2ZzKNcBr9xiRx01XHPBr08VqibDZGgXraDqFJ7Flws2QDw==",
-      "type": "package",
-      "path": "wixtoolset.bal.wixext/6.0.2",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "OSMFEULA.txt",
-        "README.md",
-        "build/WixToolset.Bal.wixext.targets",
-        "icon.png",
-        "wixext6/WixToolset.BootstrapperApplications.wixext.dll",
-        "wixtoolset.bal.wixext.6.0.2.nupkg.sha512",
-        "wixtoolset.bal.wixext.nuspec"
-      ]
-    }
-  },
+  "libraries": {},
   "projectFileDependencyGroups": {
-    "native,Version=v0.0": [
-      "WixToolset.Bal.wixext >= 6.0.2"
-    ]
+    "native,Version=v0.0": []
   },
   "packageFolders": {
     "C:\\Users\\Jensuuu\\.nuget\\packages\\": {},
@@ -40,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Bundle.wixproj",
-      "projectName": "SystemAdministratorToolbox-Setup-x86",
-      "projectPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Bundle.wixproj",
+      "projectUniqueName": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
+      "projectName": "SystemAdministratorToolbox-x86",
+      "projectPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\SystemAdministratorToolbox.Msi.wixproj",
       "packagesPath": "C:\\Users\\Jensuuu\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Jensuuu\\Documents\\KOOD\\SysAdmin-Toolbox\\SystemAdministrator ToolBox\\Installer\\obj\\",
       "projectStyle": "PackageReference",
@@ -78,13 +52,7 @@
     "frameworks": {
       "native": {
         "framework": "native",
-        "targetAlias": "native",
-        "dependencies": {
-          "WixToolset.Bal.wixext": {
-            "target": "Package",
-            "version": "[6.0.2, )"
-          }
-        }
+        "targetAlias": "native"
       }
     }
   }
